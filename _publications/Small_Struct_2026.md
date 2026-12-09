@@ -2,7 +2,7 @@
 title: "Strain‐Induced Anion Redox and Structural Evolution in Ni‐Rich Layered Cathodes"
 collection: publications
 category: manuscripts
-permalink: /publication/Small_Struct_2026.md"
+permalink: /publication/Small_Struct_2026
 excerpt: 'This DFT study systematically investigates how compressive strain affects the anionic redox behavior, structural evolution, Li-ion transport, and Ni migration in LiNiO₂ cathodes, revealing strain-induced Jahn–Teller-like distortion and charge disproportionation that promote oxygen oxidation and mechano-electrochemical degradation in all-solid-state batteries..'
 date: 2026-10-31
 venue: 'Small Structures'
