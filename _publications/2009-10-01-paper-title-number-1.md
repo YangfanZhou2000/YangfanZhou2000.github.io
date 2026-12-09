@@ -2,7 +2,7 @@
 title: "Strain‐Induced Anion Redox and Structural Evolution in Ni‐Rich Layered Cathodes"
 collection: publications
 category: manuscripts
-permalink: /publication/2009-10-01-paper-title-number-1
+permalink: https://doi.org/10.1002/sstr.70663
 excerpt: #'This paper is about the number 1. The number 2 is left for future work.'
 date: 2026-10-31
 venue: 'Small Structures'
