@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/J_Alloys_Compd_2021
 date: 2021-08-14
 venue: 'Journal of Alloys and Compounds'
-paperurl: 'https://doi.org/10.1021/acsomega.2c03074'
+paperurl: 'https://doi.org/10.1016/j.jallcom.2021.161584'
 citation: '<b>Zhou, Y.</b> et. al. &quot;Effect of solution wash on the electrochemical performance of LiNi<sub>0.8</sub>Co<sub>0.1</sub>Mn<sub>0.1</sub>O<sub>2</sub> cathode materials. &quot; <i>Journal of Alloys and Compounds</i>. 888 (2021) 161584.'
 ---
 
