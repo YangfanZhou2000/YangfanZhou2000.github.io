@@ -3,12 +3,9 @@ title: "Uncertainty qualification of surface diffusion barriers on lithium metal
 collection: publications
 category: manuscripts
 permalink: /publications/J_Power_Sources_2025
-excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
-date: 2010-10-01
-venue: 'Journal 1'
-slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
-paperurl: 'https://academicpages.github.io/files/paper2.pdf'
-citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+venue: 'Journal of Power Sources'
+paperurl: 'https://doi.org/10.1016/j.jpowsour.2025.236181'
+citation: 'Yangfan, Zhou. (2025). &quot;Uncertainty qualification of surface diffusion barriers on lithium metal surface through multiscale simulations.&quot; <i>Journal of Power Sources</i>. 630.'
 ---
 
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+Using DFT-NEB and machine-learning-potential MD, this work calculates and quantifies the uncertainty of Li surface diffusion barriers on various low-index metal surfaces via five hopping mechanisms, shows that (111) and (211) surfaces have much higher across-step barriers than (100), reveals a two-step across-step diffusion mechanism on (100), and finds that Ba and K significantly reduce these barriers, while concluding that DFT-NEB reveals relative diffusion tendencies but dynamic simulations are essential for actual mechanisms.
