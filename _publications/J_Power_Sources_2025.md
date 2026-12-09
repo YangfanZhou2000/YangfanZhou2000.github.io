@@ -3,6 +3,7 @@ title: "Uncertainty qualification of surface diffusion barriers on lithium metal
 collection: publications
 category: manuscripts
 permalink: /publications/J_Power_Sources_2025
+date: 2025-01-09
 venue: 'Journal of Power Sources'
 paperurl: 'https://doi.org/10.1016/j.jpowsour.2025.236181'
 citation: 'Yangfan, Zhou. et. al. &quot;Uncertainty qualification of surface diffusion barriers on lithium metal surface through multiscale simulations.&quot; <i>Journal of Power Sources</i>. 630 (2025) 236181.'
