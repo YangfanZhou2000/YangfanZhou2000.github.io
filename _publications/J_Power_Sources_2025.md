@@ -2,7 +2,7 @@
 title: "Uncertainty qualification of surface diffusion barriers on lithium metal surface through multiscale simulations"
 collection: publications
 category: manuscripts
-permalink: https://doi.org/10.1016/j.jpowsour.2025.236181
+permalink: /publications/J_Power_Sources_2025
 excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
 date: 2010-10-01
 venue: 'Journal 1'
